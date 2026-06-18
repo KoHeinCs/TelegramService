@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: TelegramService
+
+server:
+  port: 1357
+
+dnt:
+  telegram:
+    bot:
+      token: ${DNT_TELEGRAM_BOT_TOKEN:test}
